@@ -1,0 +1,13 @@
+{
+  "_comment": "Option prouveur spécialisé (§9.3/§9.3.1). Fusionner ce bloc dans .mcp.json quand USE_SPECIALIZED_PROVER=true, et ajouter mcp__prover__prove à permissions.allow (§7.2).",
+  "mcpServers": {
+    "prover": {
+      "command": "npx",
+      "args": ["-y", "goedel-prover-mcp"],
+      "env": {
+        "PROVER_ENDPOINT": "${PROVER_ENDPOINT}",
+        "PROVER_MODEL": "${SPECIALIZED_PROVER_MODEL}"
+      }
+    }
+  }
+}

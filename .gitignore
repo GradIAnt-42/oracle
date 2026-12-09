@@ -1,0 +1,26 @@
+# Environnements et caches
+.venv/
+__pycache__/
+*.pyc
+
+# Lean (artefacts de build + toolchain locale installée par setup.sh)
+.elan/
+lean_project/.lake/
+*.olean
+
+# État volatile
+state/*.lock
+logs/runs/*
+!logs/runs/.gitkeep
+
+# Index de prémisses généré (régénérable via orchestrator.premise --build)
+data/premise_index/*
+!data/premise_index/.gitkeep
+
+# Modèles locaux éventuels (prouveur auto-hébergé §9.3.1)
+models/
+
+# Secrets et surcharges perso
+.env
+.env.*
+.claude/settings.local.json

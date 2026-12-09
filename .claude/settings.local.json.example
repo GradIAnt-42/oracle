@@ -1,0 +1,6 @@
+{
+  "_comment": "Surcharges personnelles (copier vers settings.local.json, gitignoré).",
+  "permissions": {
+    "allow": []
+  }
+}

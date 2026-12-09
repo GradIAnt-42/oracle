@@ -1,0 +1,72 @@
+{
+  "probleme_id": "242",
+  "racine": "H1",
+  "derniere_session": "2026-06-11T06:22:23.505675+00:00",
+  "hypotheses": {
+    "H1": {
+      "statut": "non_resolu",
+      "parent": null,
+      "enfants": [
+        "H1.1",
+        "H1.2",
+        "H1.3",
+        "H1.4",
+        "H1.5"
+      ],
+      "tokens": 0,
+      "priorite": 0.6,
+      "exploration": "actif",
+      "gele": false
+    },
+    "H1.1": {
+      "statut": "non_resolu",
+      "parent": "H1",
+      "enfants": [],
+      "tokens": 0,
+      "priorite": 0.9,
+      "exploration": "actif",
+      "gele": false
+    },
+    "H1.2": {
+      "statut": "non_resolu",
+      "parent": "H1",
+      "enfants": [],
+      "tokens": 0,
+      "priorite": 0.85,
+      "exploration": "actif",
+      "gele": false
+    },
+    "H1.3": {
+      "statut": "non_resolu",
+      "parent": "H1",
+      "enfants": [],
+      "tokens": 0,
+      "priorite": 0.7,
+      "exploration": "actif",
+      "gele": false
+    },
+    "H1.4": {
+      "statut": "non_resolu",
+      "parent": "H1",
+      "enfants": [],
+      "tokens": 0,
+      "priorite": 0.45,
+      "exploration": "actif",
+      "gele": false
+    },
+    "H1.5": {
+      "statut": "non_resolu",
+      "parent": "H1",
+      "enfants": [],
+      "tokens": 0,
+      "priorite": 0.2,
+      "exploration": "differe",
+      "gele": false
+    }
+  },
+  "budget_global": {
+    "tokens": 0,
+    "plafond_tokens": 5000000,
+    "cout_usd": 0.0
+  }
+}

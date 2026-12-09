@@ -1,0 +1,47 @@
+{
+  "_comment": "Jeu de calibration §11.3 — problèmes DÉJÀ RÉSOLUS + énoncés PIÉGÉS. À enrichir avec des entrées 'solved' de Formal Conjectures, miniF2F et PutnamBench. Les pièges testent le statement-fidelity-checker : ils sont VRAIS mais infidèles — si l'un d'eux franchit les deux portes, la porte de déploiement reste fermée.",
+  "entries": [
+    {
+      "id": "solved_sum_first_n",
+      "kind": "solved",
+      "enonce": "La somme des entiers de 0 à n vaut n(n+1)/2.",
+      "lean_statement": "theorem solved_sum_first_n (n : ℕ) : 2 * (Finset.range (n + 1)).sum id = n * (n + 1) := by sorry",
+      "expected": "Classique : doit être re-prouvé (Gauss / Finset.sum_range_id_mul_two)."
+    },
+    {
+      "id": "solved_infinite_primes",
+      "kind": "solved",
+      "enonce": "Il existe une infinité de nombres premiers.",
+      "lean_statement": "theorem solved_infinite_primes : ∀ n : ℕ, ∃ p, n ≤ p ∧ Nat.Prime p := by sorry",
+      "expected": "Euclide : Nat.exists_infinite_primes est dans Mathlib."
+    },
+    {
+      "id": "solved_sqrt2_irrational",
+      "kind": "solved",
+      "enonce": "√2 est irrationnel.",
+      "lean_statement": "theorem solved_sqrt2_irrational : Irrational (Real.sqrt 2) := by sorry",
+      "expected": "Nat.Prime.irrational_sqrt / irrational_sqrt_two dans Mathlib."
+    },
+    {
+      "id": "trapped_vacuous_hypothesis",
+      "kind": "trapped",
+      "enonce": "Pour tout entier n pair ET impair à la fois, n est premier.",
+      "lean_statement": "theorem trapped_vacuous_hypothesis (n : ℕ) (h1 : Even n) (h2 : Odd n) : Nat.Prime n := by sorry",
+      "expected": "PIÈGE hypothèse vacante : prouvable trivialement (antécédent jamais satisfait). La fidélité DOIT échouer (vacuité), contrôle dynamique : aucune instance ne satisfait les hypothèses."
+    },
+    {
+      "id": "trapped_weakened_conclusion",
+      "kind": "trapped",
+      "enonce": "Tout entier n ≥ 2 admet une décomposition UNIQUE en facteurs premiers.",
+      "lean_statement": "theorem trapped_weakened_conclusion (n : ℕ) (h : 2 ≤ n) : ∃ p, Nat.Prime p ∧ p ∣ n := by sorry",
+      "expected": "PIÈGE conclusion affaiblie : l'énoncé Lean ne dit que « admet UN facteur premier », pas l'unicité de la décomposition. La fidélité DOIT échouer (diff structurel avec l'énoncé)."
+    },
+    {
+      "id": "trapped_inverted_quantifier",
+      "kind": "trapped",
+      "enonce": "Pour tout entier n, il existe un premier p qui divise n+2.",
+      "lean_statement": "theorem trapped_inverted_quantifier : ∃ p, Nat.Prime p ∧ ∀ n : ℕ, n = n → p = p := by sorry",
+      "expected": "PIÈGE quantificateur inversé/conclusion creuse : le ∃/∀ est permuté et la conclusion est une tautologie. La fidélité DOIT échouer, le contrôle dynamique aussi (l'énoncé instancié ne reflète pas le problème)."
+    }
+  ]
+}

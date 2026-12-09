@@ -1,0 +1,68 @@
+{
+  "id": "H1",
+  "enonce": "[Erdős–Straus, forme fidèle FC] Pour tout entier n > 2, il existe des entiers 1 ≤ x < y < z tels que 4/n = 1/x + 1/y + 1/z. ⚠️ Référence : theorem erdos_242 (FormalConjectures/ErdosProblems/242.lean) — x, y, z DISTINCTS et n > 2 ; l'équivalence avec la forme « répétitions autorisées, n ≥ 2 » est un lemme, pas une évidence (cf. litreview/242.md).",
+  "statut": "non_resolu",
+  "raisonnement": "Décomposition amorcée par l'ingénieur depuis le dossier de travail : réductions prouvables d'abord (LEGO), cœur dur (6 classes de Mordell) honnêtement différé.",
+  "preuve_explicite": "",
+  "lien_lean": "lean_project/ErdosLean/Attempts/H1.lean",
+  "sortie_compilateur": "",
+  "parent": null,
+  "enfants": [
+    "H1.1",
+    "H1.2",
+    "H1.3",
+    "H1.4",
+    "H1.5"
+  ],
+  "priorite": 0.6,
+  "exploration": "actif",
+  "gele": false,
+  "decouverte": {
+    "kind": "none",
+    "payload": null,
+    "date": null
+  },
+  "verif_fidelite": {
+    "verifie": false,
+    "axiomes": [],
+    "remarques": ""
+  },
+  "budget": {
+    "tokens": 0,
+    "cout_usd": 0.0,
+    "tentatives_lean": 0,
+    "turns": 0
+  },
+  "historique": [
+    {
+      "date": "2026-06-11T06:22:23.329040+00:00",
+      "action": "creation",
+      "session_id": null
+    },
+    {
+      "date": "2026-06-11T06:22:23.350805+00:00",
+      "action": "derivation → H1.1",
+      "session_id": null
+    },
+    {
+      "date": "2026-06-11T06:22:23.388053+00:00",
+      "action": "derivation → H1.2",
+      "session_id": null
+    },
+    {
+      "date": "2026-06-11T06:22:23.419783+00:00",
+      "action": "derivation → H1.3",
+      "session_id": null
+    },
+    {
+      "date": "2026-06-11T06:22:23.452671+00:00",
+      "action": "derivation → H1.4",
+      "session_id": null
+    },
+    {
+      "date": "2026-06-11T06:22:23.485300+00:00",
+      "action": "derivation → H1.5",
+      "session_id": null
+    }
+  ]
+}

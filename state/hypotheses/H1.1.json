@@ -1,0 +1,37 @@
+{
+  "id": "H1.1",
+  "enonce": "Cas pair : pour tout n > 2 pair, n = 2m, il existe 1 ≤ x < y < z tels que 4/n = 1/x + 1/y + 1/z. Piste : 4/(2m) = 2/m = 1/m + 1/(m+1) + 1/(m(m+1)), distincts pour m ≥ 2.",
+  "statut": "non_resolu",
+  "raisonnement": "",
+  "preuve_explicite": "",
+  "lien_lean": "lean_project/ErdosLean/Attempts/H1_1.lean",
+  "sortie_compilateur": "",
+  "parent": "H1",
+  "enfants": [],
+  "priorite": 0.9,
+  "exploration": "actif",
+  "gele": false,
+  "decouverte": {
+    "kind": "none",
+    "payload": null,
+    "date": null
+  },
+  "verif_fidelite": {
+    "verifie": false,
+    "axiomes": [],
+    "remarques": ""
+  },
+  "budget": {
+    "tokens": 0,
+    "cout_usd": 0.0,
+    "tentatives_lean": 0,
+    "turns": 0
+  },
+  "historique": [
+    {
+      "date": "2026-06-11T06:22:23.350795+00:00",
+      "action": "creation",
+      "session_id": null
+    }
+  ]
+}

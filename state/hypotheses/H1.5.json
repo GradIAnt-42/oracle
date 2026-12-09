@@ -1,0 +1,37 @@
+{
+  "id": "H1.5",
+  "enonce": "CŒUR OUVERT — 6 classes de carrés : pour tout premier p ≡ r (mod 840) avec r ∈ {1, 121, 169, 289, 361, 529}, il existe 1 ≤ x < y < z tels que 4/p = 1/x + 1/y + 1/z. 75+ ans d'efforts ; obstruction de Schinzel (aucune famille finie d'identités polynomiales ne suffit). Issue réaliste : non_resolu documenté. Pistes : dossier §6 (A : une seule classe ; B : crible demi-dimensionnel ; C : équations modulaires de Salez).",
+  "statut": "non_resolu",
+  "raisonnement": "",
+  "preuve_explicite": "",
+  "lien_lean": "lean_project/ErdosLean/Attempts/H1_5.lean",
+  "sortie_compilateur": "",
+  "parent": "H1",
+  "enfants": [],
+  "priorite": 0.2,
+  "exploration": "differe",
+  "gele": false,
+  "decouverte": {
+    "kind": "none",
+    "payload": null,
+    "date": null
+  },
+  "verif_fidelite": {
+    "verifie": false,
+    "axiomes": [],
+    "remarques": ""
+  },
+  "budget": {
+    "tokens": 0,
+    "cout_usd": 0.0,
+    "tentatives_lean": 0,
+    "turns": 0
+  },
+  "historique": [
+    {
+      "date": "2026-06-11T06:22:23.485290+00:00",
+      "action": "creation",
+      "session_id": null
+    }
+  ]
+}

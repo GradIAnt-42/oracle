@@ -1,0 +1,37 @@
+{
+  "id": "H1.3",
+  "enonce": "Classe couverte p ≡ 3 (mod 4) : pour tout premier p > 2 avec p ≡ 3 (mod 4), il existe 1 ≤ x < y < z tels que 4/p = 1/x + 1/y + 1/z (identité polynomiale classique à instancier).",
+  "statut": "non_resolu",
+  "raisonnement": "",
+  "preuve_explicite": "",
+  "lien_lean": "lean_project/ErdosLean/Attempts/H1_3.lean",
+  "sortie_compilateur": "",
+  "parent": "H1",
+  "enfants": [],
+  "priorite": 0.7,
+  "exploration": "actif",
+  "gele": false,
+  "decouverte": {
+    "kind": "none",
+    "payload": null,
+    "date": null
+  },
+  "verif_fidelite": {
+    "verifie": false,
+    "axiomes": [],
+    "remarques": ""
+  },
+  "budget": {
+    "tokens": 0,
+    "cout_usd": 0.0,
+    "tentatives_lean": 0,
+    "turns": 0
+  },
+  "historique": [
+    {
+      "date": "2026-06-11T06:22:23.419775+00:00",
+      "action": "creation",
+      "session_id": null
+    }
+  ]
+}

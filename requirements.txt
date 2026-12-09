@@ -1,0 +1,17 @@
+# requirements.txt — outillage Python du projet (orchestration, analyse, SotA)
+# PAS de lean, PAS de claude-code ici (briques séparées, installées par setup.sh).
+
+# --- Orchestration & analyse ---
+requests>=2.32           # appels web/API pour la revue de littérature
+beautifulsoup4>=4.12     # parsing erdosproblems.com / wiki Tao
+networkx>=3.3            # arbre d'hypothèses en mémoire
+graphviz>=0.20           # export visuel de l'arbre (binaire `dot` requis hors pip)
+rich>=13.7               # rendu terminal de tree.py
+jsonschema>=4.22         # validation du schéma des fichiers de sauvegarde
+python-dotenv>=1.0       # lecture de config locale
+
+# --- Fonctions à fort levier (retriever §8.3, calibration §11.3) ---
+sentence-transformers>=3.0   # embeddings de lemmes Mathlib
+faiss-cpu>=1.8               # index ANN pour la recherche de prémisses
+# Le serveur Lean interactif (§9.2) et le prouveur spécialisé (§9.3) sont des
+# binaires/serveurs externes branchés via MCP, PAS des paquets pip (cf. §7.3).

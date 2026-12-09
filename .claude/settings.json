@@ -1,0 +1,33 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-settings.json",
+  "permissions": {
+    "defaultMode": "acceptEdits",
+    "allow": [
+      "Bash(lake build*)",
+      "Bash(lake env lean*)",
+      "Bash(lake exe cache get*)",
+      "Bash(git status*)", "Bash(git diff*)", "Bash(git add*)", "Bash(git commit*)",
+      "Bash(.venv/bin/python*)",
+      "Read(./state/**)", "Read(./litreview/**)", "Read(./data/**)",
+      "Edit(./lean_project/ErdosLean/Attempts/**)",
+      "Edit(./state/**)",
+      "mcp__exa__search", "mcp__exa__get_contents",
+      "mcp__lean-lsp__goal", "mcp__lean-lsp__term_goal", "mcp__lean-lsp__hover",
+      "mcp__lean-lsp__search", "mcp__lean-lsp__diagnostics",
+      "WebSearch", "WebFetch"
+    ],
+    "deny": [
+      "Bash(rm -rf*)",
+      "Bash(git push*)",
+      "Bash(curl*)", "Bash(wget*)",
+      "Read(./.env)", "Read(./.env.*)", "Read(**/.credentials.json)",
+      "Edit(./CLAUDE.md)", "Edit(./STYLES.md)", "Edit(./.claude/**)"
+    ],
+    "ask": [
+      "Bash(lake update*)"
+    ]
+  },
+  "env": {
+    "CLAUDE_CODE_ENABLE_TELEMETRY": "1"
+  }
+}

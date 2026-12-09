@@ -1,0 +1,37 @@
+{
+  "id": "H1.2",
+  "enonce": "Réduction au cas premier : si l'énoncé H1 vaut pour tout premier p > 2, alors il vaut pour tout n > 2. Piste : n = kp avec p premier impair → multiplier les dénominateurs par k préserve x < y < z ; les puissances de 2 relèvent du cas pair (H1.1).",
+  "statut": "non_resolu",
+  "raisonnement": "",
+  "preuve_explicite": "",
+  "lien_lean": "lean_project/ErdosLean/Attempts/H1_2.lean",
+  "sortie_compilateur": "",
+  "parent": "H1",
+  "enfants": [],
+  "priorite": 0.85,
+  "exploration": "actif",
+  "gele": false,
+  "decouverte": {
+    "kind": "none",
+    "payload": null,
+    "date": null
+  },
+  "verif_fidelite": {
+    "verifie": false,
+    "axiomes": [],
+    "remarques": ""
+  },
+  "budget": {
+    "tokens": 0,
+    "cout_usd": 0.0,
+    "tentatives_lean": 0,
+    "turns": 0
+  },
+  "historique": [
+    {
+      "date": "2026-06-11T06:22:23.388041+00:00",
+      "action": "creation",
+      "session_id": null
+    }
+  ]
+}
